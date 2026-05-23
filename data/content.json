@@ -1,0 +1,123 @@
+{
+  "brand": {
+    "logoImage": "",
+    "logoText": "D",
+    "companyName": "DEFA RESOURCES SDN BHD",
+    "tagline": "PRIME MOVER LOGISTIC"
+  },
+  "hero": {
+    "badge": "Malaysia's Trusted Prime Mover Specialist",
+    "titleLine1": "Heavy Cargo,",
+    "titleAccent": "Delivered",
+    "titleLine2": "On Time. Every Time.",
+    "description": "DEFA Resources Sdn Bhd provides reliable prime mover logistics for factories, trading companies, and SMEs across Malaysia — from port pick-up to factory door delivery.",
+    "heroImage": "",
+    "whatsappNumber": "60126932131",
+    "stats": [
+      { "id": "1", "value": "500+", "label": "Deliveries" },
+      { "id": "2", "value": "10+", "label": "Years Experience" },
+      { "id": "3", "value": "24/7", "label": "Support" }
+    ]
+  },
+  "services": [
+    {
+      "id": "1",
+      "title": "Port & Customs Pickup",
+      "desc": "Efficient container haulage from Westports, Port Klang, and Penang Port — cleared and delivered fast."
+    },
+    {
+      "id": "2",
+      "title": "Factory-to-Factory Transport",
+      "desc": "Move heavy machinery, raw materials, and bulk cargo between factories safely and on schedule."
+    },
+    {
+      "id": "3",
+      "title": "Warehouse & Storage Solutions",
+      "desc": "Short and long-term warehousing with inventory management for importers and manufacturers."
+    },
+    {
+      "id": "4",
+      "title": "Nationwide Delivery",
+      "desc": "Full coverage across Peninsular Malaysia — from Johor Bahru to Alor Setar, we deliver everywhere."
+    },
+    {
+      "id": "5",
+      "title": "Express & Urgent Delivery",
+      "desc": "Time-sensitive cargo handled with priority scheduling. Same-day dispatch available upon request."
+    },
+    {
+      "id": "6",
+      "title": "Cargo Insurance",
+      "desc": "Full cargo insurance coverage for every shipment — your goods are protected from pickup to delivery."
+    }
+  ],
+  "whyUs": {
+    "intro": "We don't just move cargo — we build long-term partnerships with our clients. From a single container to a fleet-sized project, we treat every delivery like it's our most important one.",
+    "whatsappNumber": "60126932131",
+    "reasons": [
+      {
+        "id": "1",
+        "number": "01",
+        "title": "Experienced & Licensed",
+        "desc": "Over 10 years in the prime mover industry with all required permits and licences — fully compliant and road-ready."
+      },
+      {
+        "id": "2",
+        "number": "02",
+        "title": "Modern Fleet",
+        "desc": "Well-maintained prime movers of various tonnages to handle everything from 20ft containers to oversized heavy cargo."
+      },
+      {
+        "id": "3",
+        "number": "03",
+        "title": "Competitive Pricing",
+        "desc": "Transparent pricing with no hidden fees. We provide detailed quotes upfront so you can plan your logistics budget with confidence."
+      },
+      {
+        "id": "4",
+        "number": "04",
+        "title": "Real-Time Updates",
+        "desc": "Stay informed at every stage. We keep you updated on your shipment status from pickup to final delivery."
+      }
+    ]
+  },
+  "testimonials": [
+    {
+      "id": "1",
+      "name": "Lim Ah Kow",
+      "role": "Factory Manager, Selangor",
+      "initial": "L",
+      "text": "DEFA has been our go-to logistics partner for 3 years. They're always on time and their drivers are professional. Highly recommended for any factory with regular container movements.",
+      "stars": 5
+    },
+    {
+      "id": "2",
+      "name": "Rajesh Kumar",
+      "role": "Import/Export Manager, Penang",
+      "initial": "R",
+      "text": "We import machinery regularly from Port Klang, and DEFA handles all our container pickups seamlessly. Their pricing is fair and they always keep us updated on the delivery status.",
+      "stars": 5
+    },
+    {
+      "id": "3",
+      "name": "Siti Aminah",
+      "role": "SME Owner, Johor Bahru",
+      "initial": "S",
+      "text": "As a small business owner, I appreciate that DEFA treats my deliveries with the same care as bigger clients. Very responsive on WhatsApp and the team is trustworthy.",
+      "stars": 5
+    }
+  ],
+  "contact": {
+    "phone": "+60 12-693 2131",
+    "phoneName": "Thass",
+    "email": "info@defaresources.com.my",
+    "address": "No.6, Jalan Nobat 3, Taman Perindustrian Tg Minyak, 75260 Melaka.",
+    "hours": "Mon – Sat: 8am – 6pm  |  24/7 Emergency",
+    "whatsappNumber": "60126932131",
+    "whatsappMessage": "Hi DEFA Resources, I need a logistics quote."
+  },
+  "footer": {
+    "tagline": "Your trusted prime mover logistics partner in Malaysia — reliable, professional, and always on time.",
+    "companyReg": "12345678"
+  }
+}
